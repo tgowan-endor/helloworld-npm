@@ -10,3 +10,4 @@ Minimal private npm package used to probe Endor Labs **Google Artifact Registry*
 const pkg = require("@tgowan-endor/helloworld-npm");
 console.log(pkg.success); // true
 ```
+# lab full-scan probe 2026-12-11T08:20:51.1977501-06:00
